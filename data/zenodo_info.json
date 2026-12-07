@@ -1,0 +1,10 @@
+{
+  "repository": "zenodo",
+  "base_url": "https://zenodo.org/oai2d",
+  "metadata_prefix": "oai_dc",
+  "requested_records": 300,
+  "harvested_records": 300,
+  "from": "2023-01-01",
+  "until": "2024-12-31",
+  "harvest_date": "2026-12-07T16:40:38Z"
+}

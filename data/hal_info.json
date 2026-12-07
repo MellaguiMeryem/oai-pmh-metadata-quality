@@ -1,0 +1,10 @@
+{
+  "repository": "hal",
+  "base_url": "https://api.archives-ouvertes.fr/oai/hal/",
+  "metadata_prefix": "oai_dc",
+  "requested_records": 300,
+  "harvested_records": 300,
+  "from": "2023-01-01",
+  "until": "2024-12-31",
+  "harvest_date": "2026-12-07T16:38:58Z"
+}
