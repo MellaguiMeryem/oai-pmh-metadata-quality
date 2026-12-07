@@ -1,0 +1,6 @@
+PDI category,Dublin Core evidence,Assessable from DC?,Limitation,UGD,HAL,Zenodo
+Reference,Persistent identifier (DOI or Handle) in dc:identifier / dc:relation,Partly,"DC can carry identifiers, but not their persistence guarantees",5.3,23.0,100.0
+Provenance,dc:creator + dc:publisher + dc:date all present,Partly,Only who/when created; no custody history or preservation events (needs PREMIS),38.7,100.0,99.7
+Context,dc:relation or dc:source present,Partly,Links to related resources only; no structured context,100.0,100.0,99.0
+Fixity,None (no checksum element in DC),No,Checksums are not exposed in oai_dc; requires PREMIS/METS,,,
+Access Rights,Machine-readable license (CC URI) in dc:rights,Partly,Free text is common; only URIs are machine-actionable,0.0,1.0,75.7
